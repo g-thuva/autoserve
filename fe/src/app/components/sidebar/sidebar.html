@@ -1,0 +1,34 @@
+<mat-nav-list class="side-list">
+  <a mat-list-item routerLink="/dashboard" routerLinkActive="active">
+    <mat-icon>dashboard</mat-icon>
+    <span>Dashboard</span>
+  </a>
+  <a mat-list-item routerLink="/book-service" routerLinkActive="active">
+    <mat-icon>book_online</mat-icon>
+    <span>Book Service</span>
+  </a>
+  <a mat-list-item routerLink="/notifications" routerLinkActive="active">
+    <mat-icon #notifIcon [matBadge]="unreadCount()" matBadgeColor="warn" matBadgeSize="small">notifications</mat-icon>
+    <span>Notifications</span>
+  </a>
+  <a mat-list-item routerLink="/services" routerLinkActive="active">
+    <mat-icon>build</mat-icon>
+    <span>My Bookings</span>
+  </a>
+  <a mat-list-item routerLink="/my-vehicles" routerLinkActive="active">
+    <mat-icon>directions_car</mat-icon>
+    <span>My Vehicles</span>
+  </a>
+  <a mat-list-item routerLink="/past-orders" routerLinkActive="active">
+    <mat-icon>history</mat-icon>
+    <span>Past Orders</span>
+  </a>
+  <a mat-list-item routerLink="/request-modification" routerLinkActive="active">
+    <mat-icon>edit</mat-icon>
+    <span>Request Modification</span>
+  </a>
+  <a mat-list-item routerLink="/payment-details" routerLinkActive="active">
+    <mat-icon>payments</mat-icon>
+    <span>Payment Details</span>
+  </a>
+</mat-nav-list>

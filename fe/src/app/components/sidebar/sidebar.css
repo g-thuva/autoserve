@@ -1,0 +1,55 @@
+.side-list {
+  padding: 16px 0;
+  overflow: visible !important;
+  position: relative;
+}
+
+.side-list a.mat-mdc-list-item {
+  gap: 12px;
+  margin: 4px 8px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  color: #424242;
+  overflow: visible !important;
+  position: relative;
+}
+
+/* Extra padding for notification item to accommodate badge */
+.side-list a.mat-mdc-list-item:has(mat-icon[matBadge]) {
+  padding-right: 24px !important;
+}
+
+.side-list a.mat-mdc-list-item:hover {
+  background-color: rgba(25, 118, 210, 0.08) !important;
+  color: #1976d2;
+}
+
+.side-list a.mat-mdc-list-item.active {
+  background-color: rgba(25, 118, 210, 0.12) !important;
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.side-list mat-icon {
+  color: inherit;
+  overflow: visible !important;
+  position: relative;
+  margin-right: 4px;
+  padding: 2px;
+}
+
+.side-list mat-icon.mat-badge {
+  overflow: visible !important;
+  margin-right: 4px;
+  padding: 2px;
+}
+
+/* Ensure badge wrapper has visible overflow */
+.side-list a.mat-mdc-list-item ::ng-deep .mat-badge-wrapper {
+  overflow: visible !important;
+}
+
+.side-list a.mat-mdc-list-item ::ng-deep .mat-badge-content {
+  overflow: visible !important;
+}
+
